@@ -1,0 +1,16 @@
+.DS_Store
+.env
+
+# Go
+backend/api
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Local data
+postgres_data/
